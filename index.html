@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--=============== REMIXICONS ===============-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+  <!-- <link rel="stylesheet" href="src/css/swiper-bundle.min.css" /> -->
+  <link rel="stylesheet" href="/src/css/style.css" />
+  <title>travel-website</title>
+</head>
+
+<body>
+  <!--==================== HEADER ====================-->
+  <header
+    class="fixed top-0 left-0 w-full bg-transparent z-fixed transition-[background-color,box-shadow] duration-[.4s]"
+    id="header">
+    <nav class="nav container">
+      <a href="#" class="flex items-center gap-x-1 font-semibold text-color-white transition-[color] duration-[.4s]">
+        <img src="src/img/logo.svg" alt="image" class="transition-[filter] duration-[.4s]" />
+        <span>GoTravel</span>
+      </a>
+      <div class="nav__menu lg:static lg:w-auto lg:bg-transparent lg:shadow-none lg:py-0 lg:flex lg:items-center"
+        id="nav-menu">
+        <ul class="text-center flex flex-col gap-y-8 lg:flex-row lg:gap-x-8">
+          <li><a href="#home" class="nav__link active-link text-color-title lg:text-color-white">Home</a></li>
+          <li><a href="#destination" class="nav__link text-color-title lg:text-color-white">Destination</a></li>
+          <li><a href="#testimonial" class="nav__link text-color-title lg:text-color-white">Testimonial</a></li>
+          <li><a href="#gallery" class="nav__link text-color-title lg:text-color-white">Gallery</a></li>
+          <li><a href="#join" class="nav__link text-color-title lg:text-color-white">Contact</a></li>
+        </ul>
+        <!-- button close -->
+        <div class="nav__icons text-color-title absolute top-4 right-6 lg:hidden" id="nav-close">
+          <i class="ri-close-large-line"></i>
+        </div>
+      </div>
+      <div class="flex items-center gap-x-4">
+        <!-- theme button -->
+        <i class="ri-moon-fill nav__icons" id="theme-button"></i>
+        <!-- toggle button -->
+        <div class="nav__icons lg:hidden" id="nav-toggle">
+          <i class="ri-apps-2-fill"></i>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!--==================== MAIN ====================-->
+  <main class="main">
+    <!--==================== HOME ====================-->
+    <section class="relative section" id="home">
+      <img src="src/img/home-bg.png" alt="image"
+        class="absolute top-0 left-0 w-full h-full object-cover object-center blur-2xl" />
+      <div class="relative pt-8 pb-12 gap-y-12 container grid grid-cols-1 lg:grid-cols-2 lg:items-center lg:gap-12">
+        <div class="text-center text-color-white lg:text-left">
+          <h1 class="text-3xl md:text-4xl lg:text-5xl/[110%] font-bold mb-4">
+            Travel <br />
+            Around <br />
+            The World
+          </h1>
+          <p class="mb-8 lg:max-w-[400px]">
+            Explore the best beautiful tourist spots in the countries and see
+            the world on all your amazing adventures.
+          </p>
+          <a href="#destination" class="button button__opa-30">
+            Explore The World
+            <i class="ri-arrow-right-long-line"></i>
+          </a>
+        </div>
+
+        <div
+          class="swiper rounded-3xl overflow-hidden max-w-[320px] justify-self-center lg:justify-self-end lg:max-w-[400px]">
+          <div class="swiper-wrapper">
+            <article class="home__article swiper-slide">
+              <img src="src/img/home-img-1.png" alt="image" class="home__img" />
+            </article>
+            <article class="home__article swiper-slide">
+              <img src="src/img/home-img-2.png" alt="image" class="home__img" />
+            </article>
+            <article class="home__article swiper-slide">
+              <img src="src/img/home-img-3.png" alt="img" class="home__img" />
+            </article>
+            <article class="home__article swiper-slide">
+              <img src="src/img/home-img-4.png" alt="img" class="home__img" />
+            </article>
+          </div>
+          <div class="swiper-button-prev"><i class="ri-arrow-left-long-line"></i></div>
+          <div class="swiper-button-next"><i class="ri-arrow-right-long-line"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== DESTINATION ====================-->
+    <section class="section" id="destination">
+      <h2 class="section__title">
+        Find Your Best <br> Destination
+      </h2>
+      <div class="grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center container grid">
+        <article class="destination__card">
+          <img src="src/img/destination-img-3.png" alt="image" class="destination__img">
+          <div class="destination__data">
+            <h3 class="destination__subtitle">Santorini</h3>
+            <h2 class="destination__title">ISLAND</h2>
+            <p class="destination__country">
+              <i class="ri-map-pin-2-fill"></i>
+              <span>Grecia</span>
+            </p>
+          </div>
+        </article>
+        <article class="destination__card ">
+          <img src="src/img/destination-img-1.png" alt="image" class="destination__img">
+          <div class="destination__data">
+            <h3 class="destination__subtitle">Bali</h3>
+            <h2 class="destination__title">ISLAND</h2>
+            <p class="destination__country">
+              <i class="ri-map-pin-2-fill"></i>
+              <span>Indonesia</span>
+            </p>
+          </div>
+        </article>
+        <article class="destination__card">
+          <img src="src/img/destination-img-2.png" alt="image" class="destination__img">
+          <div class="destination__data">
+            <h3 class="destination__subtitle">Banana</h3>
+            <h2 class="destination__title">BEACH</h2>
+            <p class="destination__country">
+              <i class="ri-map-pin-2-fill"></i>
+              <span>Thailand</span>
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+    <!--==================== TESTIMONIAL ====================-->
+    <section class="testimonial section" id="testimonial">
+      <div class="container grid">
+        <div class="testimonial__container grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <!-- Testimonial Image -->
+          <div class="testimonial__images relative justify-self-center lg:justify-self-start">
+            <img src="src/img/testimonial-img.png" alt="testimonial image"
+              class="w-full max-w-[350px] lg:max-w-[450px] rounded-3xl">
+          </div>
+
+          <!-- Testimonial Content -->
+          <div class="testimonial__content">
+            <div class="mb-8 text-center lg:text-left">
+              <h2 class="section__title mb-4 lg:text-left">What People Say <br> About Us</h2>
+              <p class="text-color-text">
+                See what our clients have to say about their experiences with us.
+              </p>
+            </div>
+
+            <div class="swiper testimonial-swiper">
+              <div class="swiper-wrapper">
+                <!-- Testimonial 1 -->
+                <article
+                  class="testimonial__card swiper-slide w-[320px] bg-white/5 p-8 rounded-3xl border border-white/10 backdrop-blur-sm">
+                  <i class="ri-double-quotes-l text-4xl text-teal-400 mb-4 block"></i>
+                  <p class="mb-6 text-color-text">
+                    "The trip was absolutely amazing! The guide was knowledgeable and the scenery was breathtaking.
+                    Highly recommended!"
+                  </p>
+                  <div class="flex items-center gap-4">
+                    <img src="src/img/testimonial-profile-1.png" alt="profile"
+                      class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                      <h3 class="font-semibold text-color-title">John Doe</h3>
+                      <div class="flex text-yellow-400 text-sm">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Testimonial 2 -->
+                <article
+                  class="testimonial__card swiper-slide w-[320px] bg-white/5 p-8 rounded-3xl border border-white/10 backdrop-blur-sm">
+                  <i class="ri-double-quotes-l text-4xl text-teal-400 mb-4 block"></i>
+                  <p class="mb-6 text-color-text">
+                    "A truly unforgettable experience. Everything was well organized and the hotels were top notch. Will
+                    definitely book again."
+                  </p>
+                  <div class="flex items-center gap-4">
+                    <img src="src/img/testimonial-profile-2.png" alt="profile"
+                      class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                      <h3 class="font-semibold text-color-title">Jane Smith</h3>
+                      <div class="flex text-yellow-400 text-sm">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Testimonial 3 -->
+                <article
+                  class="testimonial__card swiper-slide w-[320px] bg-white/5 p-8 rounded-3xl border border-white/10 backdrop-blur-sm">
+                  <i class="ri-double-quotes-l text-4xl text-teal-400 mb-4 block"></i>
+                  <p class="mb-6 text-color-text">
+                    "Great service and friendly staff. They made sure we had everything we needed. The best travel
+                    agency I've used."
+                  </p>
+                  <div class="flex items-center gap-4">
+                    <img src="src/img/testimonial-profile-3.png" alt="profile"
+                      class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                      <h3 class="font-semibold text-color-title">Mike Johnson</h3>
+                      <div class="flex text-yellow-400 text-sm">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <!-- Pagination -->
+              <!-- <div class="swiper-pagination mt-8"></div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== GALLERY ====================-->
+    <section class="gallery section" id="gallery">
+      <h2 class="section__title">
+        Visit Our <br> Gallery
+      </h2>
+
+      <div class="container grid grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+        <!-- Gallery Item 1 -->
+        <article class="relative overflow-hidden rounded-3xl group">
+          <img src="src/img/gallery-img-1.png" alt="gallery image"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <h3 class="text-white font-semibold text-lg">Beautiful Landscape</h3>
+          </div>
+        </article>
+
+        <!-- Gallery Item 2 -->
+        <article class="relative overflow-hidden rounded-3xl group">
+          <img src="src/img/gallery-img-2.png" alt="gallery image"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <h3 class="text-white font-semibold text-lg">City Lights</h3>
+          </div>
+        </article>
+
+        <!-- Gallery Item 3 -->
+        <article class="relative overflow-hidden rounded-3xl group">
+          <img src="src/img/gallery-img-3.png" alt="gallery image"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <h3 class="text-white font-semibold text-lg">Mountain View</h3>
+          </div>
+        </article>
+
+        <!-- Gallery Item 4 -->
+        <article class="relative overflow-hidden rounded-3xl group lg:col-span-3 lg:w-[60%] lg:justify-self-center">
+          <img src="src/img/gallery-img-4.png" alt="gallery image"
+            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+            <h3 class="text-white font-semibold text-lg">Ocean Sunset</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!--==================== JOIN ====================-->
+    <section class="join section relative" id="join">
+      <div class="container relative z-10">
+        <div
+          class="bg-teal-950/20 backdrop-blur-xl border border-white/10 rounded-3xl p-8 md:p-12 overflow-hidden relative">
+          <!-- Decorative Background -->
+          <div
+            class="absolute top-0 right-0 w-64 h-64 bg-teal-500/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none">
+          </div>
+          <div
+            class="absolute bottom-0 left-0 w-64 h-64 bg-orange-500/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2 pointer-events-none">
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="join__data text-center lg:text-left">
+              <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white leading-tight">
+                Your Journey <br> Starts Here
+              </h2>
+              <p class="mb-8 text-color-text lg:max-w-md">
+                Get up to date with the latest travel news and information from us.
+                Subscribe to our newsletter to receive the latest updates.
+              </p>
+
+              <form action="" class="flex flex-col sm:flex-row gap-3 w-full max-w-lg mx-auto lg:mx-0">
+                <div class="relative w-full">
+                  <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                    <i class="ri-mail-line text-gray-400 text-lg"></i>
+                  </div>
+                  <input type="email" placeholder="Enter your email"
+                    class="w-full pl-11 pr-4 py-4 bg-white/5 border border-white/10 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-teal-400 focus:bg-white/10 transition-all">
+                </div>
+                <button class="button whitespace-nowrap shadow-lg shadow-teal-500/20 hover:shadow-teal-500/40">
+                  Subscribe <i class="ri-arrow-right-line"></i>
+                </button>
+              </form>
+            </div>
+
+            <div class="join__image justify-self-center lg:justify-self-end relative">
+              <div class="relative group">
+                <div
+                  class="absolute inset-0 bg-teal-500/20 rounded-3xl blur-xl group-hover:blur-2xl transition-all duration-500">
+                </div>
+                <img src="src/img/join-img.png" alt="join image"
+                  class="relative w-full max-w-[350px] lg:max-w-[450px] rounded-3xl shadow-2xl transform group-hover:scale-[1.02] transition-transform duration-500">
+
+                <div
+                  class="absolute -bottom-6 -left-6 bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/20 hidden sm:block animate-bounce-slow shadow-lg">
+                  <div class="flex items-center gap-3">
+                    <div class="bg-gradient-to-br from-teal-400 to-teal-600 p-2.5 rounded-full text-white shadow-lg">
+                      <i class="ri-user-star-fill text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold text-white">Join Us</h3>
+                      <span class="text-xs text-white/70">For best experience</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--==================== FOOTER ====================-->
+  <footer class="footer bg-container-color/30 pt-20 pb-8">
+    <div class="container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+      <!-- Brand -->
+      <div class="footer__content">
+        <a href="#" class="flex items-center gap-x-1 font-semibold text-color-white text-xl mb-4">
+          <img src="src/img/logo.svg" alt="image" />
+          <span>GoTravel</span>
+        </a>
+        <p class="text-color-text text-sm mb-6">
+          Explore the world with us and <br> make your journey unforgettable.
+        </p>
+        <div class="flex gap-4">
+          <a href="#" class="text-color-text hover:text-first-color transition-colors text-xl"><i
+              class="ri-facebook-fill"></i></a>
+          <a href="#" class="text-color-text hover:text-first-color transition-colors text-xl"><i
+              class="ri-instagram-fill"></i></a>
+          <a href="#" class="text-color-text hover:text-first-color transition-colors text-xl"><i
+              class="ri-twitter-x-line"></i></a>
+          <a href="#" class="text-color-text hover:text-first-color transition-colors text-xl"><i
+              class="ri-youtube-fill"></i></a>
+        </div>
+      </div>
+
+      <!-- About -->
+      <div class="footer__content">
+        <h3 class="text-color-title font-semibold mb-4">About</h3>
+        <ul class="flex flex-col gap-3">
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">About Us</a></li>
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">Features</a></li>
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">News & Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div class="footer__content">
+        <h3 class="text-color-title font-semibold mb-4">Company</h3>
+        <ul class="flex flex-col gap-3">
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">Why Us?</a></li>
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">Partner With Us</a>
+          </li>
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="footer__content">
+        <h3 class="text-color-title font-semibold mb-4">Support</h3>
+        <ul class="flex flex-col gap-3">
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">Account</a></li>
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">Support Center</a>
+          </li>
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">Feedback</a></li>
+          <li><a href="#" class="text-color-text hover:text-first-color transition-colors text-sm">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container border-t border-white/10 pt-8">
+      <p class="text-center text-color-text text-sm">
+        &#169; 2024 GoTravel. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!--========== SCROLL UP ==========-->
+
+  <!--=============== SCROLLREVEAL ===============-->
+  <!-- <script src=""></script> -->
+
+  <!--=============== SWIPER JS ===============-->
+  <!-- <script src="/src/js/swiper-bundle.min.js"></script> -->
+
+  <!--=============== MAIN JS ===============-->
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+
+</html>
